@@ -1,4 +1,5 @@
 Embassy - embajada
+
 Consulate - consulado
 
 ### Non emergency appointment
@@ -11,6 +12,7 @@ Calle Serrano 75
 
 Email: [amemb@embusa.es](amemb@embusa.es)
 Website: [https://es.usembassy.gov/embassy-consulates/madrid/](https://es.usembassy.gov/embassy-consulates/madrid/)
+
 
 In case of emergency, call +34 91-587-2200 (from the United States call 1-888-407-4747).
 
